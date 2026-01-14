@@ -1,0 +1,5 @@
+numpy
+pandas
+spotpy
+pyyaml
+openpyxl

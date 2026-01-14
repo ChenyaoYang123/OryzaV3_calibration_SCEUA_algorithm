@@ -1,0 +1,14 @@
+# Example ORYZA configuration (edit paths for your local environment)
+oryza:
+  exe_path: /path/to/ORYZA3.exe
+  workspace_dir: /path/to/oryza_workspace   # contains control file, crop files, exp files, etc.
+  control_file: control.dat
+  daily_output_file: res.dat
+  crop_template_file: yixiangyou2115_copy.crp
+  crop_target_file: yixiangyou2115.crp
+  # how to map treatments to ORYZA experiment files (optional; depends on your workspace)
+  treatment_to_exp:
+    N0: N0.exp
+    N1: N1.exp
+    N2: N2.exp
+    N3: N3.exp
